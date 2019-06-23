@@ -2,6 +2,7 @@ extern crate clap;
 use clap::{App, Arg};
 
 mod problem_77;
+mod problem_92;
 
 fn main() {
     let matches = App::new("Project Euler")
@@ -28,6 +29,7 @@ fn main() {
                 None => println!("Result not found"),
             }
         }
+        Some("92") => println!("{} numbers arrive at 89", problem_92::solve()),
         Some(problem) => println!("Solution not found for problem {}", problem),
         None => println!("No problem specified"),
     }
